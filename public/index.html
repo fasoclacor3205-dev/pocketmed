@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="PocketMed: simuladores médicos portátiles, modelos anatómicos y materiales de entrenamiento clínico.">
+<meta name="theme-color" content="#102039">
+<title>PocketMed | Simulación médica portátil</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body><div id="pocketmed">
+  
+  <div class="top"><span>PocketMed · Catálogo de demostración</span><span>Perú · PEN (S/)</span></div>
+  <header class="nav">
+    <button class="brand" data-act="home"><span class="mark" aria-hidden="true"><span class="pocket-symbol"></span><span class="medical-cross"></span><span class="speed-stroke"></span></span><span class="wordmark">pocket<em>med</em></span></button>
+    <nav class="navlinks"><button data-act="home">Inicio</button><button data-act="category" data-cat="Simuladores">Simuladores</button><button data-act="category" data-cat="Anatomía">Anatomía</button><button data-act="category" data-cat="Material clínico">Material clínico</button></nav>
+    <div class="actions"><button class="iconbtn" data-act="admin"><i data-lucide="settings" aria-hidden="true"></i> Admin demo</button><button class="iconbtn" data-act="cart" aria-label="Carrito"><i data-lucide="shopping-bag" aria-hidden="true"></i> <span id="mp-count">0</span></button></div>
+  </header>
+  <div class="toast" id="mp-toast" role="status"></div>
+  <main id="mp-main">
+    <div id="mp-shop">
+      <section class="hero" id="mp-hero">
+        <div><div class="eyebrow"><span class="dot"></span> Simulación médica portátil</div><h1>Entrena hoy.<br><span>Domina la medicina.</span></h1><p>Simuladores portátiles, modelos anatómicos y materiales clínicos para entrenar desde el primer día de tu formación.</p><button class="primary" data-act="catalog">Explorar catálogo <i data-lucide="arrow-right" aria-hidden="true"></i></button></div>
+        <div class="hero-art"><div class="showcase"><img data-product-img="heart" alt="Modelo anatómico de corazón"><small>Modelos anatómicos</small></div><div class="mini-stack"><div class="showcase"><img data-product-img="suture" alt="Kit de sutura"><small>Práctica clínica</small></div><div class="showcase"><img data-product-img="lap" alt="Simulador laparoscópico"><small>Simulación quirúrgica</small></div></div></div>
+      </section>
+      <div class="perks"><span><i data-lucide="graduation-cap"></i> Formación médica</span><span><i data-lucide="briefcase-medical"></i> Entrenamiento portátil</span><span><i data-lucide="package"></i> Catálogo especializado</span></div>
+      <section class="section" id="mp-catalog">
+        <div class="heading"><div><div class="eyebrow">Tienda online</div><h2>Entrena con el equipo adecuado</h2></div><span class="muted" id="mp-results"></span></div>
+        <div class="toolbar"><div class="tabs" id="mp-tabs"></div><div class="filters"><input id="mp-search" type="search" placeholder="Buscar producto…" aria-label="Buscar producto"><select id="mp-sort" aria-label="Ordenar productos"><option value="featured">Destacados</option><option value="low">Menor precio</option><option value="high">Mayor precio</option></select></div></div>
+        <div id="mp-products" class="products"></div>
+      </section>
+    </div>
+    <section class="section" id="mp-detail" hidden></section>
+    <section class="section" id="mp-cart" hidden></section>
+    <section class="section" id="mp-admin" hidden>
+      <div class="heading admin-intro"><div><div class="eyebrow">Gestión de tienda</div><h2>Panel de productos</h2><p class="muted">Modo demostración: tus cambios se guardan solo en este navegador. Aún no se publican a otros clientes.</p></div><button class="primary" data-act="new">+ Nuevo producto</button></div>
+      <form id="mp-form" class="panel" hidden><h3 id="mp-formtitle">Nuevo producto</h3><div class="formgrid"><label>Nombre del producto<input id="mp-name" required maxlength="100"></label><label>Categoría<select id="mp-category"><option>Simuladores</option><option>Anatomía</option><option>Material clínico</option></select></label><label>Precio (S/)<input id="mp-price" type="number" step=".01" min="0" required></label><label>Imagen del producto<input id="mp-image" type="file" accept="image/*"></label><label class="full">Descripción<textarea id="mp-desc" rows="3" maxlength="600"></textarea></label></div><div class="form-actions"><button type="button" class="secondary" data-act="cancel">Cancelar</button><button class="primary" type="submit">Guardar producto</button></div></form>
+      <div class="heading"><strong id="mp-inv-count"></strong><button class="secondary" data-act="home">Ver tienda</button></div><div id="mp-inventory" class="inventory"></div>
+    </section>
+  </main>
+  <footer class="footer"><div><strong class="wordmark">pocket<em>med</em></strong><br><span>Aprendizaje médico práctico.</span></div>
+    <div class="social-area"><strong class="social-title">Síguenos</strong><div class="social-buttons">
+      <button type="button" class="social-btn" data-social="Instagram" aria-label="Instagram"><i data-lucide="instagram" aria-hidden="true"></i><span>Instagram</span></button>
+      <button type="button" class="social-btn" data-social="Facebook" aria-label="Facebook"><i data-lucide="facebook" aria-hidden="true"></i><span>Facebook</span></button>
+      <button type="button" class="social-btn" data-social="TikTok" aria-label="TikTok"><i data-lucide="music-2" aria-hidden="true"></i><span>TikTok</span></button>
+      <button type="button" class="social-btn whatsapp" data-social="WhatsApp" aria-label="WhatsApp"><i data-lucide="message-circle" aria-hidden="true"></i><span>WhatsApp</span></button>
+    </div><div class="social-feedback" role="status" aria-live="polite" hidden></div></div>
+    <div class="footer-bottom"><span>© 2026 PocketMed</span><span>Demostración · Precios referenciales</span></div>
+  </footer>
+  
+</div>
+
+<script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+<script src="app.js" defer></script>
+</body></html>
